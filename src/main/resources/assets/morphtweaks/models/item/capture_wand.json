@@ -1,0 +1,14 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "morphtweaks:item/capture_wand_empty"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "morphtweaks:item/capture_wand_full"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+DisableInfiniteWater = true
+DisableHostileMobCapture = true
+DisableVanillaBiomeReplacement = false
+DryWorldCleanup = true
+DryAllOverworld = false

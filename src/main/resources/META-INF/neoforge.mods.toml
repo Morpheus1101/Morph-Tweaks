@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="morphtweaks"
+version="1.21.1-2.0.0-beta.1"
+displayName="MorphTweaks"
+authors="TheRealp455w0rd, Morpheus1101 (original); 1.21.1 community port"
+description="Modernized dry-world generation, Mob Capture Wand, Voidifier, Enchanter and Soul Bound."
+[[dependencies.morphtweaks]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.morphtweaks]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

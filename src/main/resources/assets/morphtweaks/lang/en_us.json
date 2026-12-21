@@ -1,0 +1,14 @@
+{
+  "item.morphtweaks.capture_wand": "Mob Capture Wand",
+  "block.morphtweaks.enchanter": "Enchanter",
+  "block.morphtweaks.voidifier": "Voidifier",
+  "block.morphtweaks.fake_air": "Fake Air",
+  "itemGroup.morphtweaks.main": "MorphTweaks",
+  "tooltip.morphtweaks.empty": "Right-click a mob to capture it.",
+  "tooltip.morphtweaks.captured": "Captured mob: %s",
+  "container.morphtweaks.enchanter": "Book | Item | Lapis | Result",
+  "enchantment.morphtweaks.soul_bound": "Soul Bound",
+  "generator.morphtweaks.morphcraft": "MorphCraft (Dry World)",
+  "container.morphtweaks.voidifier": "Voidifier (destroys items)",
+  "message.morphtweaks.enchanter_cost": "Enchanter cost: %s XP levels"
+}

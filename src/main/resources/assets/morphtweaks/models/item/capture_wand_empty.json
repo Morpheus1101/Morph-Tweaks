@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "morphtweaks:item/capture_wand_empty"
+  }
+}
